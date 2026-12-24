@@ -1931,7 +1931,7 @@
     "tone": "1",
     "tone_location": "In Front [1]",
     "components": "木, 庄",
-    "resolved_props": "木 (Fig Tree), 庄 (variant of 莊|庄[zhuang1])",
+    "resolved_props": "木 (Fig Tree), 庄 (Villa)",
     "image": "<img src=\"MBP_note_1778227240270.jpg\">"
   },
   {
@@ -1954,7 +1954,7 @@
     "id": "1778227389",
     "hanzi": "砖",
     "pinyin": "zhuān",
-    "english": "Variant Of 甎|砖[zhuan1]",
+    "english": "Brick",
     "initial": "Zhu",
     "actor": "Daddy Pig 猪 (zhū)",
     "set": "-an",

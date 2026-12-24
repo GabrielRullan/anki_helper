@@ -1451,7 +1451,7 @@
     "tone": "3",
     "tone_location": "Room [3]",
     "components": "辶, 隶",
-    "resolved_props": "辶 (Running machine), 隶 (variant of 隸|隶[li4])",
+    "resolved_props": "辶 (Running machine), 隶 (Servant)",
     "suspended": true,
     "tags": [
       "junda_tier_tier_2",
@@ -1778,7 +1778,7 @@
     "tone": "1",
     "tone_location": "In Front [1]",
     "components": "宀, 兔",
-    "resolved_props": "宀 ([temp] Roof), 兔 (variant of 兔[tu4])",
+    "resolved_props": "宀 ([temp] Roof), 兔 (Rabbit)",
     "suspended": true,
     "tags": [
       "junda_tier_tier_2",
@@ -3534,7 +3534,7 @@
     "tone": "1",
     "tone_location": "In Front [1]",
     "components": "人, 隶, 彡",
-    "resolved_props": "人 (Ragdoll), 隶 (variant of 隸|隶[li4]), 彡 (Cousin Itt\\)",
+    "resolved_props": "人 (Ragdoll), 隶 (Servant), 彡 (Cousin Itt\\)",
     "suspended": true,
     "tags": [
       "junda_tier_tier_3",
